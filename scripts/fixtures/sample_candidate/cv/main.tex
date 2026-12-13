@@ -1,0 +1,124 @@
+\documentclass[a4paper,9pt]{extarticle}
+\usepackage{extsizes}
+
+% --- Geometry & Encoding (Native Vector T1 Font with Full Unicode Support) ---
+\usepackage[left=1.15cm, right=1.15cm, top=0.72cm, bottom=0.72cm]{geometry}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\usepackage{tabularx}
+
+% --- Color Palette (Executive Navy & Crisp Charcoal) ---
+\definecolor{primary}{RGB}{18, 52, 99}
+\definecolor{darkgray}{RGB}{30, 41, 59}
+\definecolor{lightgray}{RGB}{90, 102, 120}
+\definecolor{rulecolor}{RGB}{148, 163, 184}
+
+% --- Basic Document Settings ---
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\hypersetup{
+    colorlinks=true,
+    urlcolor=darkgray,
+    linkcolor=primary,
+    pdftitle={Alex Morgan - CV},
+    pdfauthor={Alex Morgan}
+}
+\color{darkgray}
+
+% --- Section Heading Formatting ---
+\titleformat{\section}
+  {\normalsize\bfseries\color{primary}}
+  {}
+  {0em}
+  {}
+  [\vspace{1pt}{\color{rulecolor}\titlerule[0.6pt]}]
+\titlespacing*{\section}{0pt}{4.5pt}{2.5pt}
+
+% --- Full-Width Entry Macros (Compatible with verify_cv_facts.py \entry{dates}{role}{company}{bullets}) ---
+\newcommand{\entry}[4]{%
+\noindent{\textbf{#2}} \hfill {\small\textcolor{lightgray}{#1}} \\
+{\small\textit{#3}}%
+\vspace{0.5pt}%
+{\small #4}%
+\vspace{2.5pt}%
+}
+
+\newcommand{\simpleentry}[3]{%
+\noindent{\textbf{#2}} \hfill {\small\textcolor{lightgray}{#1}} \\
+{\small\textit{#3}}%
+\vspace{2.5pt}%
+}
+
+\begin{document}
+
+% ==================== CENTERED EXECUTIVE HEADER ====================
+\begin{center}
+    {\LARGE\bfseries\color{primary} Alex Morgan} \\[2pt]
+    % === TAILOR_HEADLINE_START ===
+    {\normalsize Finance, Controlling \& Data Analytics \textbar\ M.Sc. Economics}
+    % === TAILOR_HEADLINE_END ===
+    \\[3pt]
+    {\small Berlin, Germany \ $\bullet$ \ +49 170 0000000 \ $\bullet$ \ \href{mailto:alex.morgan@example.com}{alex.morgan@example.com} \ $\bullet$ \ \href{https://linkedin.com/in/alex-morgan-example}{linkedin.com/in/alex-morgan-example}}
+\end{center}
+\vspace{-4pt}
+
+% ==================== PROFILE ====================
+\section*{Profile}
+\small
+% === TAILOR_SUMMARY_START ===
+Analytical M.Sc.\ Economics student at Sample University Berlin and B.Sc.\ Business Administration graduate with \textbf{2+ years of practical experience} across financial reporting, ledger reconciliation, and operational KPI analytics at \textbf{Northstar Analytics GmbH} and Acme Retail Group. Experienced in building repeatable reporting workflows and variance models in \textbf{MS Excel, SQL, and Python}.
+% === TAILOR_SUMMARY_END ===
+
+% ==================== PROFESSIONAL EXPERIENCE ====================
+\section*{Professional Experience}
+% === TAILOR_EXPERIENCE_HIGHLIGHTS_START ===
+\entry{May 2025 -- Present}{Working Student -- Operations \& Data Analytics}{Northstar Analytics GmbH --- Berlin, Germany}{%
+  \begin{itemize}[leftmargin=1.2em, label=\textbullet, itemsep=1pt, topsep=1.5pt, parsep=0pt]
+    \item \textbf{KPI \& Variance Reporting:} Built and maintained weekly operational cost and delivery-variance dashboards using \textbf{MS Excel} (\textbf{Pivot Tables, XLOOKUP}) and \textbf{SQL}.
+    \item \textbf{Data Cleaning \& Automation:} Authored repeatable \textbf{Python (Pandas)} scripts reconciling supplier CSV exports against internal order logs, cutting weekly reporting turnaround time by 60\%.
+    \item \textbf{Cross-Team Coordination:} Partnered with operations leads to investigate recurring cost anomalies and document process improvements.
+  \end{itemize}
+}
+
+\entry{Apr 2023 -- Sep 2024}{Junior Financial Analyst}{Acme Retail Group --- Berlin, Germany}{%
+  \begin{itemize}[leftmargin=1.2em, label=\textbullet, itemsep=1pt, topsep=1.5pt, parsep=0pt]
+    \item Reconciled accounts payable/receivable ledgers, vendor invoices, and payment-provider statements using structured \textbf{MS Excel} models.
+    \item Supported monthly closing cycles by preparing plan-vs-actual cost variance tables and commentary for management reviews.
+  \end{itemize}
+}
+% === TAILOR_EXPERIENCE_HIGHLIGHTS_END ===
+
+% ==================== QUANTITATIVE & ACADEMIC PROJECTS ====================
+\section*{Quantitative \& Academic Projects}
+\noindent{\textbf{European Inflation Pass-Through Panel Study}} \hfill {\small\textcolor{lightgray}{2026}} \\
+{\small\textit{Quantitative Economics Project --- Sample University Berlin (\textbf{SQL, Python, MS Excel})}}
+\begin{itemize}[leftmargin=1.2em, label=\textbullet, itemsep=1pt, topsep=1.5pt, parsep=0pt]
+  \item{\small Built a reproducible \textbf{SQL} and \textbf{Python (Pandas, statsmodels)} workflow merging public Eurostat HICP inflation and retail price-index series to evaluate cost pass-through and export automated monthly variance tables to \textbf{MS Excel}.}
+\end{itemize}
+
+% ==================== EDUCATION ====================
+\section*{Education}
+\noindent{\textbf{M.Sc. Economics}} \hfill {\small\textcolor{lightgray}{Oct 2025 -- Sep 2027 (expected)}} \\
+{\small\textit{Sample University Berlin --- Berlin, Germany}} \\[2.5pt]
+\noindent{\textbf{B.Sc. Business Administration --- GPA 1.5}} \hfill {\small\textcolor{lightgray}{Oct 2021 -- Jul 2025}} \\
+{\small\textit{Example Technical University --- Germany}}
+
+% ==================== SKILLS & LANGUAGES ====================
+\section*{Skills \& Languages}
+\small
+\noindent
+% === TAILOR_SKILLS_START ===
+\begin{tabularx}{\textwidth}{@{}p{3.3cm} X@{}}
+  \textbf{Finance \& Analytics:} & Financial \& Cost Analysis, Account Reconciliation, Variance Analysis, Monthly Closing Support, KPI Reporting \\[1.5pt]
+  \textbf{Data \& Tools:} & \textbf{MS Excel} (Financial Modeling, Pivot Tables, XLOOKUP), \textbf{Python} (Pandas, NumPy, statsmodels), \textbf{SQL}, MS PowerPoint, LaTeX \\[1.5pt]
+  \textbf{Languages:} & \textbf{English (C1 -- Fluent)}, \textbf{German (B1 -- Intermediate)}
+\end{tabularx}
+% === TAILOR_SKILLS_END ===
+
+\end{document}

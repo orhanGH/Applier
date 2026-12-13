@@ -1,0 +1,15 @@
+{
+  "destination": "https://personio.example.invalid/application",
+  "fields": {
+    "Vorname": {"name": "first_name", "label": "Vorname", "type": "text", "required": true},
+    "Nachname": {"name": "last_name", "label": "Nachname", "type": "text", "required": true},
+    "Email": {"name": "email", "label": "E-Mail", "type": "email", "required": true},
+    "Telefon": {"name": "phone", "label": "Telefon", "type": "text", "required": false},
+    "Verfügbar ab": {"name": "available_from", "label": "Verfügbar ab", "type": "text", "required": true},
+    "Gehaltsvorstellung (brutto/Jahr)": {"name": "salary_expectations", "label": "Gehaltsvorstellung", "type": "text", "required": true}
+  },
+  "uploads": {
+    "cv": {"name": "documents.cv", "id": "doc-input-cv", "label": "Upload Lebenslauf"},
+    "other": {"name": "documents.other", "id": "doc-input-other", "label": "Upload Andere"}
+  }
+}

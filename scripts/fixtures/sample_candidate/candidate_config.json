@@ -1,0 +1,245 @@
+{
+  "candidate": {
+    "full_name": "Alex Morgan",
+    "file_slug": "Alex_Morgan",
+    "email": "alex.morgan@example.com",
+    "obsolete_emails": [],
+    "city": "Berlin",
+    "country": "Germany",
+    "country_de": "Deutschland",
+    "target_summary": "Working Student / Voluntary Internship / Part-Time <=20h (Berlin & Potsdam — Office/Hybrid)",
+    "default_headline": {
+      "EN": "Finance, Controlling & Data Analytics | M.Sc. Economics",
+      "DE_B1": "Finanzen, Controlling & Datenanalyse | M.Sc. Economics"
+    }
+  },
+  "filters": {
+    "require_office_or_hybrid": true,
+    "reject_mandatory_internship": true,
+    "reject_full_time_only": true,
+    "reject_fluent_german": true,
+    "german_max_level": "B1",
+    "reject_mandatory_extra_docs": true,
+    "min_fit_score": 3.5,
+    "default_country": "Germany",
+    "default_scout_locations": [
+      "Berlin, Germany",
+      "Potsdam, Germany"
+    ],
+    "target_cities": {
+      "berlin": 1.0,
+      "potsdam": 0.85,
+      "teltow": 0.8,
+      "oranienburg": 0.75
+    },
+    "target_regions": [
+      "berlin",
+      "brandenburg"
+    ],
+    "reject_cities": [
+      "münchen",
+      "muenchen",
+      "munich",
+      "hamburg",
+      "frankfurt",
+      "stuttgart",
+      "köln",
+      "koeln",
+      "cologne",
+      "düsseldorf",
+      "duesseldorf",
+      "dusseldorf",
+      "bonn",
+      "leipzig",
+      "dresden",
+      "nürnberg",
+      "nuernberg",
+      "nuremberg",
+      "bremen",
+      "hannover",
+      "karlsruhe",
+      "mannheim",
+      "augsburg",
+      "freiburg",
+      "wiesbaden",
+      "mainz",
+      "heidelberg",
+      "regensburg",
+      "kiel",
+      "rostock",
+      "erfurt",
+      "magdeburg",
+      "saarbrücken",
+      "zürich",
+      "wien",
+      "vienna"
+    ],
+    "domain_keywords": {
+      "high": [
+        "werkstudent finance",
+        "werkstudent controlling",
+        "werkstudent accounting",
+        "werkstudent rechnungswesen",
+        "werkstudent buchhaltung",
+        "working student finance",
+        "working student accounting",
+        "working student controlling",
+        "working student data",
+        "working student analytics",
+        "financial analyst",
+        "business analyst",
+        "finance & controlling",
+        "finance & accounting"
+      ],
+      "medium": [
+        "finance",
+        "finanz",
+        "accounting",
+        "controlling",
+        "rechnungswesen",
+        "buchhaltung",
+        "audit",
+        "economics",
+        "kpi",
+        "reporting",
+        "operations",
+        "analytics",
+        "data",
+        "sql",
+        "python",
+        "excel",
+        "budget",
+        "forecasting",
+        "treasury",
+        "compliance",
+        "risk"
+      ]
+    },
+    "disqualifying_roles": [
+      "software engineer",
+      "software developer",
+      "softwareentwickler",
+      "frontend developer",
+      "backend developer",
+      "fullstack",
+      "full-stack",
+      "devops",
+      "cloud engineer",
+      "site reliability",
+      "embedded engineer",
+      "lagerhelfer",
+      "staplerfahrer",
+      "zusteller",
+      "kurier",
+      "fahrer",
+      "reinigungskraft",
+      "koch",
+      "pflegefachkraft",
+      "krankenpfleger",
+      "elektroniker",
+      "mechaniker",
+      "mechatroniker",
+      "handwerker",
+      "verkäufer",
+      "kassierer",
+      "kellner",
+      "barista"
+    ]
+  },
+  "verification": {
+    "forbidden_graduation_years": [
+      "2024",
+      "2025",
+      "2026"
+    ],
+    "expected_graduation_hint": "2027 or 2028 (e.g. 09/2027)",
+    "enforce_german_max_b1": true,
+    "enforce_no_extra_doc_claims": true,
+    "default_allowed_employers": [
+      "northstar analytics",
+      "acme retail"
+    ]
+  },
+  "cv": {
+    "experience_blocks": {
+      "EN": [
+        {
+          "key": "exp_1_bullets",
+          "dates": "May 2025 -- Present",
+          "role": "Working Student -- Operations \\& Data Analytics",
+          "company": "Northstar Analytics GmbH --- Berlin, Germany"
+        },
+        {
+          "key": "exp_2_bullets",
+          "dates": "Apr 2023 -- Sep 2024",
+          "role": "Junior Financial Analyst",
+          "company": "Acme Retail Group --- Berlin, Germany"
+        }
+      ],
+      "DE_B1": [
+        {
+          "key": "exp_1_bullets",
+          "dates": "05/2025 -- Heute",
+          "role": "Werkstudent -- Operations \\& Data Analytics",
+          "company": "Northstar Analytics GmbH --- Berlin, Deutschland"
+        },
+        {
+          "key": "exp_2_bullets",
+          "dates": "04/2023 -- 09/2024",
+          "role": "Junior Financial Analyst",
+          "company": "Acme Retail Group --- Berlin, Deutschland"
+        }
+      ]
+    },
+    "immutable_languages_row": {
+      "EN": "\\textbf{Languages:} & \\textbf{English (C1 -- Fluent)}, \\textbf{German (B1 -- Intermediate)}",
+      "DE_B1": "\\textbf{Sprachen:} & \\textbf{Englisch (C1 -- Verhandlungssicher)}, \\textbf{Deutsch (B1 -- Mittelstufe)}"
+    }
+  },
+  "interview_prep": {
+    "language_profile_en": "English (C1 -- Fluent) / German (B1 -- Intermediate)",
+    "language_profile_de": "Deutsch (B1 -- Mittelstufe) / Englisch (C1 -- Verhandlungssicher)",
+    "star_stories_en": [
+      {
+        "title": "Automated Weekly KPI Reporting (Northstar Analytics GmbH | May 2025--Present)",
+        "situation": "Weekly operational cost and delivery variance reports were compiled manually from multiple CSV exports.",
+        "task": "Reduce reporting turnaround time and eliminate copy-paste formula errors.",
+        "action": "Built a repeatable SQL and Python (Pandas) aggregation script feeding a structured MS Excel Pivot Table dashboard.",
+        "result": "Cut weekly reporting time by 60% and improved consistency across team review decks."
+      },
+      {
+        "title": "Monthly Ledger Reconciliation & Cost Tracking (Acme Retail Group | Apr 2023--Sep 2024)",
+        "situation": "High invoice volume across regional suppliers caused recurring month-end discrepancies.",
+        "task": "Reconcile open AP/AR items and summarize cost variances before monthly closing.",
+        "action": "Standardized XLOOKUP and Pivot Table checks across vendor statements and flagged exceptions early.",
+        "result": "Reduced unresolved month-end items and supported on-time monthly closing reports."
+      }
+    ],
+    "star_stories_de": [
+      {
+        "title": "Automatisierung des wöchentlichen KPI-Reportings (Northstar Analytics GmbH | seit 05/2025)",
+        "situation": "Wöchentliche Kosten- und Abweichungsberichte wurden manuell aus mehreren CSV-Exporten zusammengestellt.",
+        "task": "Reduzierung des Zeitaufwands und Vermeidung manueller Übertragungsfehler.",
+        "action": "Aufbau eines reproduzierbaren SQL- und Python-(Pandas)-Skripts mit Export in ein strukturiertes MS-Excel-Dashboard.",
+        "result": "60 % schnellere Berichtserstellung und konsistente Kennzahlen für das Team."
+      },
+      {
+        "title": "Monatliche Kontenabstimmung & Kostenkontrolle (Acme Retail Group | 04/2023--09/2024)",
+        "situation": "Hohe Rechnungsanzahl bei Lieferanten führte regelmäßig zu offenen Posten am Monatsende.",
+        "task": "Saubere Abstimmung offener Kreditoren-/Debitorenbuchungen vor dem Monatsabschluss.",
+        "action": "Standardisierung von XVERWEIS- und Pivot-Prüfungen zur frühzeitigen Klärung von Abweichungen.",
+        "result": "Weniger offene Differenzen und pünktliche Monatsabschlüsse."
+      }
+    ],
+    "talking_points_en": [
+      "Pitch (60 sec): M.Sc. Economics student at Sample University Berlin (Expected 09/2027), B.Sc. Business Administration, with 2+ years of practical experience in analytics and financial reporting.",
+      "Study Timeline & Hours: Enrolled through 09/2027; available up to 20h/week during semester (full-time during breaks), immediate start.",
+      "Languages: English C1 (fluent), German B1 (intermediate)."
+    ],
+    "talking_points_de": [
+      "Über mich (60 Sek.): M.Sc. Economics an der Sample University Berlin (vorauss. 09/2027), B.Sc. Business Administration und über 2 Jahre Praxiserfahrung in Datenanalyse und Finanzreporting.",
+      "Verfügbarkeit: Eingeschrieben bis vorauss. 09/2027, bis zu 20 Std./Woche im Semester (40 Std. in den Ferien), Start ab sofort.",
+      "Sprachen: Englisch C1 (verhandlungssicher), Deutsch B1 (Mittelstufe)."
+    ]
+  }
+}

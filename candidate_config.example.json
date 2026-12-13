@@ -1,0 +1,65 @@
+{
+  "candidate": {
+    "full_name": "",
+    "first_name": "",
+    "last_name": "",
+    "file_slug": "",
+    "email": "",
+    "phone": "",
+    "city": "",
+    "country": "",
+    "country_de": "",
+    "target_summary": "",
+    "obsolete_emails": [],
+    "default_headline": {
+      "EN": "",
+      "DE_B1": ""
+    }
+  },
+  "filters": {
+    "require_office_or_hybrid": false,
+    "reject_mandatory_internship": false,
+    "reject_full_time_only": false,
+    "reject_fluent_german": false,
+    "reject_mandatory_extra_docs": false,
+    "min_fit_score": 0.0,
+    "default_country": "",
+    "default_scout_locations": [],
+    "target_cities": {},
+    "target_regions": [],
+    "reject_cities": [],
+    "domain_keywords": {
+      "high": [],
+      "medium": []
+    },
+    "disqualifying_roles": []
+  },
+  "verification": {
+    "forbidden_graduation_years": [],
+    "expected_graduation_hint": "",
+    "enforce_german_max_b1": false,
+    "enforce_no_extra_doc_claims": true,
+    "default_allowed_employers": []
+  },
+  "cv": {
+    "experience_blocks": {
+      "EN": [],
+      "DE_B1": []
+    },
+    "immutable_languages_row": {
+      "EN": "",
+      "DE_B1": ""
+    }
+  },
+  "interview_prep": {
+    "language_profile_en": "",
+    "language_profile_de": "",
+    "star_stories_en": [],
+    "star_stories_de": [],
+    "talking_points_en": [],
+    "talking_points_de": []
+  },
+  "evidence": {
+    "verified_education": {}
+  }
+}

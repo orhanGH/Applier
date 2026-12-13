@@ -1,0 +1,79 @@
+\documentclass[a4paper,10.5pt]{article}
+
+% --- Packages & Geometry (Native Vector T1 lmodern Font Matching CV) ---
+\usepackage[left=2.3cm, right=2.3cm, top=2.1cm, bottom=2.1cm]{geometry}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{xcolor}
+\usepackage{hyperref}
+
+% --- Color Palette (Matches CV) ---
+\definecolor{primary}{RGB}{18, 52, 99}
+\definecolor{darkgray}{RGB}{30, 41, 59}
+\definecolor{lightgray}{RGB}{90, 102, 120}
+\definecolor{rulecolor}{RGB}{148, 163, 184}
+
+% --- Basic Document Settings ---
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.85em}
+
+\hypersetup{
+    colorlinks=true,
+    urlcolor=darkgray,
+    linkcolor=primary,
+    pdftitle={Alex Morgan - Cover Letter},
+    pdfauthor={Alex Morgan}
+}
+\color{darkgray}
+
+\begin{document}
+
+% ==================== HEADER ====================
+\begin{center}
+    {\LARGE\bfseries\color{primary} Alex Morgan} \\[0.3em]
+    % === TAILOR_CL_SUBTITLE_START ===
+    {\normalsize \textbf{Finance, Controlling \& Data Analytics \textbar\ M.Sc. Economics}} \\[0.5em]
+    % === TAILOR_CL_SUBTITLE_END ===
+    {\small Musterstraße 10, 10115 Berlin \ $\bullet$ \ +49 170 0000000 \ $\bullet$ \ \href{mailto:alex.morgan@example.com}{alex.morgan@example.com} \ $\bullet$ \ \href{https://linkedin.com/in/alex-morgan-example}{linkedin.com/in/alex-morgan-example}}
+\end{center}
+
+\vspace{-0.4em}
+{\color{rulecolor}\rule{\textwidth}{0.6pt}}
+\vspace{0.7em}
+
+% ==================== RECIPIENT & DATE ====================
+% === TAILOR_CL_RECIPIENT_START ===
+\begin{minipage}[t]{0.55\textwidth}
+    \textbf{Hiring Team} \\
+    Company Name \\
+    City, Germany
+\end{minipage}
+\begin{minipage}[t]{0.44\textwidth}
+    \raggedleft
+    Berlin, 26 November 2026
+\end{minipage}
+% === TAILOR_CL_RECIPIENT_END ===
+
+\vspace{1.2em}
+
+% ==================== SUBJECT ====================
+% === TAILOR_CL_SUBJECT_START ===
+\textbf{\large Application for Working Student Position}
+% === TAILOR_CL_SUBJECT_END ===
+
+% ==================== BODY ====================
+% === TAILOR_CL_BODY_START ===
+Dear Hiring Team,
+
+As an M.Sc.\ Economics student at Sample University Berlin (expected graduation 09/2027) with over two years of practical experience in financial reporting, ledger reconciliation, and SQL/Python analytics, I am writing to apply for your open position.
+
+Sincerely,
+
+\vspace{0.8em}
+\textbf{Alex Morgan}
+% === TAILOR_CL_BODY_END ===
+
+\end{document}

@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Applier | Applications</title>
+  <link rel="stylesheet" href="/dashboard.css">
+  <script defer src="/dashboard.js"></script>
+</head>
+<body data-applier-environment="production">
+  <header class="masthead">
+    <div class="brand"><span class="mark" aria-hidden="true">A</span><strong>Applier</strong></div>
+    <nav class="tabs" aria-label="Dashboard views">
+      <button id="show-applications" type="button" aria-pressed="true" aria-controls="applications">Applications</button>
+      <button id="show-settings" type="button" aria-pressed="false" aria-controls="settings">Candidate Settings</button>
+      <button id="show-diagnostics" type="button" aria-pressed="false" aria-controls="diagnostics">Diagnostics</button>
+      <button id="setup-passphrase" type="button" hidden>Set Applier passphrase</button>
+    </nav>
+    <span class="private"><i></i> Production · Local workspace</span>
+  </header>
+  <div class="environment-banner">Test environment · Synthetic applications and documents only</div>
+  <main>
+    <p id="native-feedback" class="notice" role="status" hidden></p>
+    <div id="applications">
+    <section class="pagehead">
+      <div><h1>Applications</h1><p>Review your documents, prepare each application, and track its outcome.</p></div>
+      <button id="refresh" class="secondary">Refresh</button>
+    </section>
+    <nav class="metrics" id="metrics" aria-label="Application categories"></nav>
+    <div class="workspace">
+      <section class="pipeline" aria-label="Application pipeline">
+        <div class="pane-head"><h2>Pipeline</h2><span id="results"></span></div>
+        <div class="controls">
+          <label><span class="sr-only">Search applications</span><input id="search" type="search" placeholder="Search company, role, or location"></label>
+          <div class="selects">
+            <label><span class="sr-only">Sort applications</span><select id="sort"><option value="fit">Highest fit</option><option value="company">Company A–Z</option><option value="recent">Newest first</option></select></label>
+          </div>
+          <label id="other-employers-control" class="employer-toggle" hidden><input id="show-other-roles" type="checkbox"> Show all saved roles</label>
+        </div>
+        <div id="jobs"></div>
+      </section>
+      <section id="detail" class="detail" aria-label="Application details" aria-live="polite"></section>
+    </div>
+    </div>
+    <section id="settings" hidden></section>
+    <section id="diagnostics" hidden>
+      <div class="pagehead">
+        <div><h1>Diagnostics</h1><p>Local dashboard, Windows approval and browser status.</p></div>
+        <button id="refresh-diagnostics" class="secondary" type="button">Refresh diagnostics</button>
+      </div>
+      <dl id="diagnostic-values" class="detail" aria-live="polite"></dl>
+    </section>
+  </main>
+  <div id="toast" role="status" hidden></div>
+</body>
+</html>

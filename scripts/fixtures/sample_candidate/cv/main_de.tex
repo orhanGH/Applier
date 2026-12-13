@@ -1,0 +1,125 @@
+\documentclass[a4paper,9pt]{extarticle}
+\usepackage{extsizes}
+
+% --- Geometry & Encoding (Native Vector T1 Font + ngerman) ---
+\usepackage[left=1.15cm, right=1.15cm, top=0.72cm, bottom=0.72cm]{geometry}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[ngerman]{babel}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\usepackage{tabularx}
+
+% --- Color Palette (Executive Navy & Crisp Charcoal) ---
+\definecolor{primary}{RGB}{18, 52, 99}
+\definecolor{darkgray}{RGB}{30, 41, 59}
+\definecolor{lightgray}{RGB}{90, 102, 120}
+\definecolor{rulecolor}{RGB}{148, 163, 184}
+
+% --- Basic Document Settings ---
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\hypersetup{
+    colorlinks=true,
+    urlcolor=darkgray,
+    linkcolor=primary,
+    pdftitle={Alex Morgan - Lebenslauf},
+    pdfauthor={Alex Morgan}
+}
+\color{darkgray}
+
+% --- Section Heading Formatting ---
+\titleformat{\section}
+  {\normalsize\bfseries\color{primary}}
+  {}
+  {0em}
+  {}
+  [\vspace{1pt}{\color{rulecolor}\titlerule[0.6pt]}]
+\titlespacing*{\section}{0pt}{4.5pt}{2.5pt}
+
+% --- Full-Width Entry Macros (Compatible with verify_cv_facts.py \entry{dates}{role}{company}{bullets}) ---
+\newcommand{\entry}[4]{%
+\noindent{\textbf{#2}} \hfill {\small\textcolor{lightgray}{#1}} \\
+{\small\textit{#3}}%
+\vspace{0.5pt}%
+{\small #4}%
+\vspace{2.5pt}%
+}
+
+\newcommand{\simpleentry}[3]{%
+\noindent{\textbf{#2}} \hfill {\small\textcolor{lightgray}{#1}} \\
+{\small\textit{#3}}%
+\vspace{2.5pt}%
+}
+
+\begin{document}
+
+% ==================== CENTERED EXECUTIVE HEADER ====================
+\begin{center}
+    {\LARGE\bfseries\color{primary} Alex Morgan} \\[2pt]
+    % === TAILOR_HEADLINE_START ===
+    {\normalsize Finanzen, Controlling \& Datenanalyse \textbar\ M.Sc. Economics}
+    % === TAILOR_HEADLINE_END ===
+    \\[3pt]
+    {\small Berlin, Deutschland \ $\bullet$ \ +49 170 0000000 \ $\bullet$ \ \href{mailto:alex.morgan@example.com}{alex.morgan@example.com} \ $\bullet$ \ \href{https://linkedin.com/in/alex-morgan-example}{linkedin.com/in/alex-morgan-example}}
+\end{center}
+\vspace{-4pt}
+
+% ==================== PROFIL ====================
+\section*{Profil}
+\small
+% === TAILOR_SUMMARY_START ===
+Analytische/r Masterstudent/in der Wirtschaftswissenschaften (\textbf{M.Sc. Economics}) an der Sample University Berlin mit B.Sc.\ in Betriebswirtschaftslehre und \textbf{über 2 Jahren Praxiserfahrung} in Finanzreporting, Kontenabstimmung und KPI-Datenanalyse bei \textbf{Northstar Analytics GmbH} und Acme Retail Group. Versiert in Abweichungsanalysen und automatisiertem Reporting mit \textbf{MS Excel, SQL und Python}.
+% === TAILOR_SUMMARY_END ===
+
+% ==================== BERUFSERFAHRUNG ====================
+\section*{Berufserfahrung}
+% === TAILOR_EXPERIENCE_HIGHLIGHTS_START ===
+\entry{05/2025 -- Heute}{Werkstudent -- Operations \& Data Analytics}{Northstar Analytics GmbH --- Berlin, Deutschland}{%
+  \begin{itemize}[leftmargin=1.2em, label=\textbullet, itemsep=1pt, topsep=1.5pt, parsep=0pt]
+    \item \textbf{KPI- \& Abweichungsreporting:} Aufbau und Pflege wöchentlicher Kosten- und Lieferabweichungs-Dashboards mit \textbf{MS Excel} (\textbf{Pivot-Tabellen, XVERWEIS}) und \textbf{SQL}.
+    \item \textbf{Datenbereinigung \& Automatisierung:} Entwicklung reproduzierbarer \textbf{Python-(Pandas)}-Skripte zum Abgleich von Lieferantendaten mit Bestellprotokollen (60\% Zeitersparnis).
+    \item \textbf{Teamübergreifende Abstimmung:} Zusammenarbeit mit operativen Teams zur Analyse wiederkehrender Kostenabweichungen und Dokumentation von Prozessverbesserungen.
+  \end{itemize}
+}
+
+\entry{04/2023 -- 09/2024}{Junior Financial Analyst}{Acme Retail Group --- Berlin, Deutschland}{%
+  \begin{itemize}[leftmargin=1.2em, label=\textbullet, itemsep=1pt, topsep=1.5pt, parsep=0pt]
+    \item Laufende Kontenabstimmung (Debitoren/Kreditoren), Prüfung von Lieferantenrechnungen und Abgleich von Zahlungsdienstleister-Auszügen in \textbf{MS Excel}.
+    \item Mitwirkung bei Monatsabschlüssen sowie Erstellung strukturierter Soll-Ist-Kostenübersichten für die Geschäftsführung.
+  \end{itemize}
+}
+% === TAILOR_EXPERIENCE_HIGHLIGHTS_END ===
+
+% ==================== QUANTITATIVE PROJEKTE ====================
+\section*{Quantitative Projekte}
+\noindent{\textbf{Europäische Inflations- \& Kostenweitergabe-Analyse}} \hfill {\small\textcolor{lightgray}{2026}} \\
+{\small\textit{Quantitatives Studienprojekt --- Sample University Berlin (\textbf{SQL, Python, MS Excel})}}
+\begin{itemize}[leftmargin=1.2em, label=\textbullet, itemsep=1pt, topsep=1.5pt, parsep=0pt]
+  \item{\small Entwicklung einer \textbf{SQL}- und \textbf{Python-(Pandas, statsmodels)}-Pipeline zur Verknüpfung öffentlicher Eurostat-Inflations- und Preisreihen inklusive automatisierter Soll-Ist-Abweichungstabellen in \textbf{MS Excel}.}
+\end{itemize}
+
+% ==================== AUSBILDUNG ====================
+\section*{Ausbildung}
+\noindent{\textbf{Master of Science (M.Sc.) in Economics}} \hfill {\small\textcolor{lightgray}{10/2025 -- vorauss. 09/2027}} \\
+{\small\textit{Sample University Berlin --- Berlin, Deutschland}} \\[2.5pt]
+\noindent{\textbf{Bachelor of Science (B.Sc.) in Betriebswirtschaftslehre --- Note 1,5}} \hfill {\small\textcolor{lightgray}{10/2021 -- 07/2025}} \\
+{\small\textit{Example Technical University --- Deutschland}}
+
+% ==================== KENNTNISSE & SPRACHEN ====================
+\section*{Kenntnisse, Tools \& Sprachen}
+\small
+\noindent
+% === TAILOR_SKILLS_START ===
+\begin{tabularx}{\textwidth}{@{}p{3.3cm} X@{}}
+  \textbf{Finanzen \& Analyse:} & Kosten- \& Abweichungsanalyse, Kontenabstimmung, vorbereitende Monatsabschlüsse, KPI-Reporting \\[1.5pt]
+  \textbf{Daten \& Tools:} & \textbf{MS Excel} (Finanzmodelle, Pivot-Tabellen, XVERWEIS), \textbf{Python} (Pandas, NumPy, statsmodels), \textbf{SQL}, MS PowerPoint, LaTeX \\[1.5pt]
+  \textbf{Sprachen:} & \textbf{Englisch (C1 -- Verhandlungssicher)}, \textbf{Deutsch (B1 -- Mittelstufe)}
+\end{tabularx}
+% === TAILOR_SKILLS_END ===
+
+\end{document}

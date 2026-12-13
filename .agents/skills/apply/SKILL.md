@@ -1,0 +1,13 @@
+---
+name: apply
+description: Prepare a reviewed Applier application and leave the form or Gmail draft for manual submission.
+---
+
+# Process an approved Applier handoff
+
+1. Read the dashboard handoff and run .venv/bin/python claim_job.py autofill-tasks. Work on one exact job ID. Only the candidate may approve its request in their own WSL terminal. Never invoke the approval command or manufacture a confirmation.
+2. Before claiming, check the listing, destination and job identity. A browser listing or application link can be opened read-only. For email use the reviewed local draft. Stop on a changed listing, unexpected mandatory fields, new declarations, authentication or CAPTCHA. Get the candidate's answers or hand off browser control as needed. Changed answers or files require a new packet and approval.
+3. Claim the job with claim Codex <job_id>.
+4. Browser only. Use check-approval <job_id> fill_form <exact-https-destination> immediately before entering reviewed fields. Use check-approval <job_id> upload <exact-https-destination> before attaching the exact files. Read the live form again and compare it with the approved packet. Avoid actions that combine file selection with final submission. When ready, run ready-for-human <job_id> fill_form <destination>. Use the documented browser takeover to leave the completed form for the candidate.
+5. Email only. Verify the connected sender matches the approved sender. Use check-approval <job_id> gmail_draft <exact-mailto-destination> only when ready to create the unsent draft. With the available Gmail create-draft tool, set the exact sender, recipient, subject, plain-text body and reviewed files in attachment_files. Call it once. Never call a Gmail send tool. If creation is uncertain, check Drafts and stop before creating another. When the draft and attachments are verified, run ready-for-human <job_id> gmail_draft <destination>. When the same Gmail account is accessible in the browser, open the exact draft through Drafts, verify it and hand it over. If the draft exists and the UI is unavailable, tell the candidate how to find it by recipient and subject. If Gmail or the local attachments are inaccessible, keep the email and files local and explain the blocker.
+6. Only the candidate clicks Submit or Send. After the candidate reports submission on the dashboard, inspect the genuine confirmation page or matching Gmail Sent message. Save confirmation.jpg or confirmation.png for web, or email_confirmation.json for mail with attempt_id, message_id, from, to, subject and label_ids containing SENT. Then run update <job_id> Codex APPLIED. If evidence cannot be saved or the outcome is uncertain, leave it pending. Never automatically repeat an attempt.

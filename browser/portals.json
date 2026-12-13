@@ -1,0 +1,84 @@
+{
+  "deloitte": {
+    "label": "Deloitte",
+    "destination": "https://deloitte.example.invalid/application",
+    "enabled": false,
+    "fields": {
+      "Vorname": {"key":"first_name","type":"text","required":true,"selector":"#Kontaktinformationen_firstname","label":"Vorname"},
+      "Nachname": {"key":"last_name","type":"text","required":true,"selector":"#Kontaktinformationen_lastname","label":"Nachname"},
+      "Private E-Mail": {"key":"email","type":"text","required":true,"selector":"#Kontaktinformationen_email","label":"Private E-Mail"},
+      "Straße und Hausnummer": {"key":"street","type":"text","required":true,"selector":"#Your_Profile_q_address","label":"Straße und Hausnummer"},
+      "Postleitzahl": {"key":"postal_code","type":"text","required":true,"selector":"#Your_Profile_q_postal_code","label":"Postleitzahl"},
+      "Stadt": {"key":"city","type":"text","required":true,"selector":"#Your_Profile_city_country","label":"Stadt"},
+      "Gewünschter Starttermin oder Kündigungsfrist": {"key":"earliest_start","type":"text","required":true,"format":"german_date","allow_start_override":true,"selector":"#Weitere_Angaben_q_possiblestartingdate","label":"Gewünschter Starttermin oder Kündigungsfrist"}
+    },
+    "uploads": {
+      "cv": {"selector":".upload-resume-focus-target input[type=file]","capacity":1},
+      "supporting": {"selector":"span.file-upload-Your_Profile_q_furtherattachments input[type=file]","capacity":1}
+    },
+    "manual": ["Ländercode und Telefonnummer","Berücksichtigung für andere Stellen","Geschlecht","Geburtsdatum","Nationalität","Hochschule","Standortwahl","Deutsch- und Englischkenntnisse","Reisebereitschaft","Gehaltsangabe inklusive Boni, falls gewünscht","Speichern der Antworten für zukünftige Bewerbungen"]
+  },
+  "factorial": {
+    "label": "Factorial",
+    "destination": "https://factorial.example.invalid/application",
+    "enabled": true,
+    "fields": {
+      "Vorname": {"key":"first_name","type":"text","required":true,"selector":"#first_name","label":"Vorname"},
+      "Nachname": {"key":"last_name","type":"text","required":true,"selector":"#last_name","label":"Nachname"},
+      "E-Mail": {"key":"email","type":"email","required":true,"selector":"#email","label":"E-Mail"},
+      "Telefon": {"key":"phone","type":"text","required":true,"selector":"#phone","label":"Telefon","prefix":"#phone_prefix"},
+      "Wohnort": {"key":"city","type":"text","required":true,"selector":"#aq_509699","label":"Wohnort"},
+      "Verfügbar ab (TT.MM.JJJJ)": {"key":"earliest_start","type":"text","required":true,"format":"german_date","selector":"#aq_509697","label":"Verfügbar ab (TT.MM.JJJJ)"},
+      "Deutschkenntnisse": {"key":"german","type":"radio","required":true,"format":"cefr","selector":"input[name='aq_509700']","choices":{"A1":"A1","A2":"A2","B1":"B1","B2":"B2","C1":"C1","C2":"C2","Muttersprache":"Muttersprache"}},
+      "Link zum LinkedIn-Profil": {"key":"professional_link","type":"text","required":false,"format":"linkedin","selector":"#aq_509701","label":"Link zum LinkedIn-Profil"}
+    },
+    "uploads": {
+      "cv": {"selector":"input#cv[name=cv]","label":"Lebenslauf (CV)","capacity":1},
+      "cover_letter": {"selector":"input#aq_509695[name=aq_509695]","label":"Anschreiben","capacity":1},
+      "supporting": {"selector":"input#aq_509696[name=aq_509696]","label":"Zeugnisse","capacity":1}
+    },
+    "manual": ["Verfügbar bis (TT.MM.JJJJ)","Datenschutzrichtlinie","Talentpool"]
+  },
+  "reply": {
+    "label": "Reply",
+    "destination": "https://reply.example.invalid/application",
+    "enabled": true,
+    "allowInvisibleCaptcha": true,
+    "fields": {
+      "Vorname": {"key":"first_name","type":"text","required":true,"selector":"main input[name=firstName]","label":"Vorname"},
+      "Nachname": {"key":"last_name","type":"text","required":true,"selector":"main input[name=lastName]","label":"Nachname"},
+      "E-Mail": {"key":"email","type":"email","required":true,"selector":"main input[name=email]","label":"E-Mail"},
+      "Telefon": {"key":"phone","type":"tel","required":true,"selector":"main input[name=telephone]","label":"Telefon* (z.B. +49 xxx xxxxxxx)"},
+      "LinkedIn Profil": {"key":"professional_link","type":"url","required":false,"format":"linkedin","selector":"main input[name=linkedin]","label":"LinkedIn Profil"},
+      "GitHub Profil": {"key":"portfolio","type":"url","required":false,"format":"github","selector":"main input[name=github]","label":"GitHub Profil"}
+    },
+    "uploads": {
+      "cv": {"selector":"main input[type=file][name=cv]","label":"Lebenslauf","capacity":1},
+      "other": {"selector":"main input[type=file][name=otherDoc]","label":"Sonstige Dokumente","capacity":1}
+    },
+    "slot_map": {"cv":"cv","cover_letter":"other","supporting":"other"},
+    "manual": ["Datenschutzbestätigung","Talentpool","Weitere Bewerbungsschritte und etwaige Sicherheitsprüfung"]
+  },
+  "msg": {
+    "label": "msg",
+    "destination": "https://msg.example.invalid/application",
+    "enabled": true,
+    "fields": {
+      "Vorname": {"key":"first_name","type":"text","required":true,"selector":"#application-form #firstName","label":"Vorname"},
+      "Nachname": {"key":"last_name","type":"text","required":true,"selector":"#application-form #lastName","label":"Nachname"},
+      "E-Mail-Adresse": {"key":"email","type":"text","required":true,"selector":"#application-form #email","label":"E-Mail-Adresse"},
+      "Telefon": {"key":"phone","type":"text","required":true,"selector":"#application-form #telephone","label":"Telefon"},
+      "Straße": {"key":"street","type":"text","required":true,"selector":"#application-form #ADDRESS_1_address2","label":"Straße"},
+      "PLZ": {"key":"postal_code","type":"text","required":true,"selector":"#application-form #ADDRESS_1_zipCode","label":"PLZ"},
+      "Ort": {"key":"city","type":"text","required":true,"selector":"#application-form #ADDRESS_1_city","label":"Ort"},
+      "Gehaltsvorstellung": {"key":"annual_salary_eur","type":"text","required":true,"selector":"#application-form #desiredSalary","label":"Gehaltsvorstellung"},
+      "Deutschkenntnisse": {"key":"german","type":"select","required":true,"format":"cefr","selector":"select[name='screeningQuestion.8']","label":"Deutschkenntnisse","choices":{"A2":"Grundkenntnisse (A2)","B2":"gute Kenntnisse (B2)","C1":"Sehr gute Kenntnisse (C1)","Muttersprache":"Muttersprachliches Niveau"}},
+      "Wie lautet deine Kündigungsfrist?": {"key":"notice_period","type":"text","required":true,"selector":"input[name='screeningQuestion.13']","label":"Wie lautet deine Kündigungsfrist?"}
+    },
+    "uploads": {
+      "documents": {"selector":"#application-form input#attachmentFile[name=attachmentFile]","label":"Vollständige Bewerbungsunterlagen"}
+    },
+    "slot_map": {"cv":"documents","cover_letter":"documents","supporting":"documents"},
+    "manual": ["Geburtsdatum","Land und Adressformat prüfen","Gewünschter Einsatzort","Reisebereitschaft in Tagen pro Woche","Wie du auf msg aufmerksam wurdest","Einwilligung zur Speicherung und internen Weiterleitung"]
+  }
+}

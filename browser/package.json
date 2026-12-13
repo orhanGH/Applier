@@ -1,0 +1,11 @@
+{
+  "name": "applier-browser-fixtures",
+  "private": true,
+  "scripts": {
+    "test": "node --test --test-concurrency=1 test_autofill.cjs test_personio.cjs test_portals.cjs",
+    "demo": "node demo.cjs"
+  },
+  "devDependencies": {
+    "playwright": "1.65.2"
+  }
+}
