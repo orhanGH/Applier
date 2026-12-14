@@ -109,3 +109,7 @@ Use the optional cover-letter fields documented in the [tailor workflow](.agents
 **Job Opportunities** contains discovered vacancies and prepared applications. **Applied**, **Interviews**, **Rejected** and **Archived** show the rest of the queue. After you submit an application yourself, use **Mark as Applied**, select the files you actually sent and confirm. Applier records the time and keeps read-only copies of the selected documents, the original links and the saved job description. You can update the outcome, save personal notes and undo the last status change.
 
 Use **Edit Documents** on a prepared application to change its CV, cover letter or local email draft. **Save Changes** stores editable text. **Regenerate PDF** compiles and verifies the updated documents before replacing the current PDFs. Submitted records are read-only for document editing. Saved revision instructions are for Codex to read later.
+
+## About me
+
+Hi, I'm **Orhan Ugur** ([@orhanGH](https://github.com/orhanGH)). This repository is part of my work in machine learning, physics, data processing, and software development.
